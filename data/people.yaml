@@ -1,0 +1,61 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:alexandre-yakovlev-dblpidxeidh, dblp: "83/4837"}
+  - {id: name:ankur-agiwal-dblpajxfejh, dblp: "09/5497"}
+  - {id: name:anthony-coadou-dblpjhxhfdh, dblp: "97/7537"}
+  - {id: name:benoit-caillaud-dblpcxbenoitcaillaud, dblp: "c/BenoitCaillaud"}
+  - {id: name:bijoy-antony-jose-dblpcadxfhdg, dblp: "203/5736"}
+  - {id: name:bin-xue-dblpiexfbda, dblp: "84/5130"}
+  - {id: name:daniel-gebhardt-dblpdixcbhf, dblp: "38/2175"}
+  - {id: name:david-berner-dblpgjxfdaj, dblp: "69/5309"}
+  - {id: name:david-kinniment-dblpkxdjkinniment, dblp: "k/DJKinniment"}
+  - {id: name:david-s-bormann-dblpefxejag, dblp: "45/4906"}
+  - {id: name:deepak-mathaikutty-dblpmxdeepakmathaikutty, dblp: "m/DeepakMathaikutty"}
+  - {id: name:dumitru-potop-butucaru-dblppxdumitrupotopbutucaru, dblp: "p/DumitruPotopButucaru"}
+  - {id: name:eckhard-grass-dblpdaxbfjh, dblp: "30/1597"}
+  - {id: name:frank-k-gurkaynak-dblpcixgchc, dblp: "28/6272"}
+  - {id: name:frederic-doucet-dblpgfxdjed, dblp: "65/3943"}
+  - {id: name:georgios-theodoropoulos-dblpfbxhfbeyb, dblp: "51/7514-1"}
+  - {id: name:hosuk-han-dblpjjxgeeg, dblp: "99/6446"}
+  - {id: name:hubert-kaeslin-dblpghxdjga, dblp: "67/3960"}
+  - {id: name:ingolf-h-kruger-dblpkxingolfkruger, dblp: "k/IngolfKruger"}
+  - {id: name:jean-pierre-talpin-dblpegxehji, dblp: "46/4798"}
+  - {id: name:jean-vivien-millo-dblpcfxeacg, dblp: "25/4026"}
+  - {id: name:julien-boucaron-dblpcjxbeca, dblp: "29/1420"}
+  - {id: name:julien-ouy-dblpchxbdfe, dblp: "27/1354"}
+  - {id: name:junbok-you-dblpdaxejae, dblp: "30/4904"}
+  - {id: name:kenneth-s-stevens-dblpeixffce, dblp: "48/5524"}
+  - {id: name:krishnaji-desai-dblpigxhfdi, dblp: "86/7538"}
+  - {id: name:loic-besnard-dblpbbxfhde, dblp: "11/5734"}
+  - {id: name:luca-macchiarulo-dblpafxfiac, dblp: "05/5802"}
+  - {id: name:luca-p-carloni-dblpgixcgee, dblp: "68/2644"}
+  - {id: name:mario-r-casu-dblpedxdid, dblp: "43/383"}
+  - {id: name:marta-z-kwiatkowska-dblpkxmartazkwiatkowska, dblp: "k/MartaZKwiatkowska"}
+  - {id: name:massimiliano-menarini-dblpehxgdii, dblp: "47/6388"}
+  - {id: name:milos-krstic-dblpddxbjfe, dblp: "33/1954"}
+  - {id: name:montek-singh-dblpjexfheg, dblp: "94/5746"}
+  - {id: name:norbert-felber-dblphdxehdi, dblp: "73/4738"}
+  - {id: name:paul-le-guernic-dblpcexcfaj, dblp: "24/2509"}
+  - {id: name:qianyi-zhang-dblpdexcddj, dblp: "34/2339"}
+  - {id: name:rajesh-k-gupta-dblpcbdxjbdiyb, dblp: "213/9138-1"}
+  - {id: name:robert-de-simone-dblpggxgijj, dblp: "66/6899"}
+  - {id: name:sandeep-k-shukla-dblpsxskshukla, dblp: "s/SKShukla"}
+  - {id: name:shomit-das-dblpbfxhfdj, dblp: "15/7539"}
+  - {id: name:sohini-dasgupta-dblpdcxchic, dblp: "32/2782"}
+  - {id: name:stephan-oetiker-dblpjgxfdjb, dblp: "96/5391"}
+  - {id: name:syed-suhaib-dblpsxsyedsuhaib, dblp: "s/SyedSuhaib"}
+  - {id: name:vikas-s-vij-dblpggxhfdj, dblp: "66/7539"}
+  - {id: name:wolfgang-fichtner-dblpfxwolfgangfichtner, dblp: "f/WolfgangFichtner"}
+  - {id: name:xin-fan-dblpihxdacbyd, dblp: "87/3021-3"}
+  - {id: name:xu-wang-dblpwxxuwangb, dblp: "w/XuWang1"}
+  - {id: name:yang-xu-dblpgbxdjagydg, dblp: "61/3906-36"}

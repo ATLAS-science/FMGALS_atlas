@@ -1,0 +1,6 @@
+# One row per edition of FMGALS. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2003	1	fm	September 2003	Pisa, Italy	
+2	2005	2	memocode	July 15, 2005	Verona, Italy	https://www.sciencedirect.com/journal/electronic-notes-in-theoretical-computer-science/vol/146/issue/2
+3	2007	3	memocode	May 29, 2007	Nice, France	https://www.sciencedirect.com/journal/electronic-notes-in-theoretical-computer-science/vol/200/issue/1
+4	2009	4	date	April 24, 2009	Nice, France	https://www.sciencedirect.com/journal/electronic-notes-in-theoretical-computer-science/vol/245/suppl/C

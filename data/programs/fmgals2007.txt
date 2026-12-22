@@ -1,0 +1,9 @@
+# FMGALS 2007 (3rd FMGALS), held with MEMOCODE 2007
+# source: https://doi.org/10.1016/j.entcs.2008.02.003; https://doi.org/10.1016/j.entcs.2008.02.004; https://doi.org/10.1016/j.entcs.2008.02.005; https://doi.org/10.1016/j.entcs.2008.02.006; https://doi.org/10.1016/j.entcs.2008.02.007 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Elastic Flow in an Application Specific Network-on-Chip | Daniel Gebhardt {Daniel Gebhardt Dblpdixcbhf}; Kenneth S. Stevens {Kenneth S. Stevens Dblpeixffce}
+Performance Evaluation of Elastic GALS Interfaces and Network Fabric | JunBok You {JunBok You Dblpdaxejae}; Yang Xu {Yang Xu Dblpgbxdjagydg}; Hosuk Han {Hosuk Han Dblpjjxgeeg}; Kenneth S. Stevens {Kenneth S. Stevens Dblpeixffce}
+Dataflow Architectures for GALS | Syed Suhaib {Syed Suhaib Dblpsxsyedsuhaib}; Deepak Mathaikutty {Deepak Mathaikutty Dblpmxdeepakmathaikutty}; Sandeep K. Shukla {Sandeep K. Shukla Dblpsxskshukla}
+Separate Compilation of Polychronous Specifications | Julien Ouy {Julien Ouy Dblpchxbdfe}; Jean-Pierre Talpin {Jean-Pierre Talpin Dblpegxehji}; Loïc Besnard {Loïc Besnard Dblpbbxfhde}; Paul Le Guernic {Paul Le Guernic Dblpcexcfaj}
+Compositionality of Statically Scheduled IP | Julien Boucaron {Julien Boucaron Dblpcjxbeca}; Jean-Vivien Millo {Jean-Vivien Millo Dblpcfxeacg}
