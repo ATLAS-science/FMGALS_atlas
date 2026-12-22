@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+2,2005,paper,Multi-Clock Latency-Insensitive Architecture and Wrapper Synthesis,Ankur Agiwal; Montek Singh,,,fmgals2005.txt
+2,2005,paper,GALS Test Chip on 130nm Process,David S. Bormann,,,fmgals2005.txt
+2,2005,paper,Another Glance at Relay Stations in Latency-Insensitive Design,Julien Boucaron; Jean-Vivien Millo; Robert de Simone,,,fmgals2005.txt
+2,2005,paper,The Role of Back-Pressure in Implementing Latency-Insensitive Systems,Luca P. Carloni,,,fmgals2005.txt
+2,2005,paper,Moving from Weakly Endochronous Systems to Delay-Insensitive Circuits,Sohini Dasgupta; Dumitru Potop-Butucaru; Benoît Caillaud; Alexandre Yakovlev,,,fmgals2005.txt
+2,2005,paper,A Verification Approach for GALS Integration of Synchronous Components,Frederic Doucet; Massimiliano Menarini; Ingolf H. Krüger; Rajesh K. Gupta; Jean-Pierre Talpin,,,fmgals2005.txt
+2,2005,paper,Design Challenges for a Differential-Power-Analysis Aware GALS-based AES Crypto ASIC,Frank K. Gürkaynak; Stephan Oetiker; Hubert Kaeslin; Norbert Felber; Wolfgang Fichtner,,,fmgals2005.txt
+2,2005,paper,A Survey of Desynchronization in a Polychronous Model of Computation,Julien Ouy,,,fmgals2005.txt
+2,2005,paper,A Functional Programming Framework for Latency Insensitive Protocol Validation,Syed Suhaib; Deepak Mathaikutty; Sandeep K. Shukla; David Berner; Jean-Pierre Talpin,,,fmgals2005.txt
+2,2005,paper,Opportunities and Challenges in Process-algebraic Verification of Asynchronous Circuit Designs,Xu Wang; Marta Z. Kwiatkowska; Georgios Theodoropoulos; Qianyi Zhang,,,fmgals2005.txt
+3,2007,paper,Elastic Flow in an Application Specific Network-on-Chip,Daniel Gebhardt; Kenneth S. Stevens,,,fmgals2007.txt
+3,2007,paper,Performance Evaluation of Elastic GALS Interfaces and Network Fabric,JunBok You; Yang Xu; Hosuk Han; Kenneth S. Stevens,,,fmgals2007.txt
+3,2007,paper,Dataflow Architectures for GALS,Syed Suhaib; Deepak Mathaikutty; Sandeep K. Shukla,,,fmgals2007.txt
+3,2007,paper,Separate Compilation of Polychronous Specifications,Julien Ouy; Jean-Pierre Talpin; Loïc Besnard; Paul Le Guernic,,,fmgals2007.txt
+3,2007,paper,Compositionality of Statically Scheduled IP,Julien Boucaron; Jean-Vivien Millo,,,fmgals2007.txt
+4,2009,paper,Modeling and Analyzing the Implementation of Latency-Insensitive Protocols Using the Polychrony Framework,Bin Xue; Sandeep K. Shukla,,,fmgals2009.txt
+4,2009,paper,Latency-Insensitive Design: Retry Relay-Station and Fusion Shell,Julien Boucaron; Anthony Coadou; Robert de Simone,,,fmgals2009.txt
+4,2009,paper,Adaptive Latency Insensitive Protocols and Elastic Circuits with Early Evaluation: A Comparative Analysis,Mario R. Casu; Luca Macchiarulo,,,fmgals2009.txt
+4,2009,paper,Desynchronisation Technique Using Petri Nets,Sohini Dasgupta; Alexandre Yakovlev,,,fmgals2009.txt
+4,2009,paper,An Analysis of the Composition of Synchronous Systems,Bijoy Antony Jose; Bin Xue; Sandeep K. Shukla,,,fmgals2009.txt
+4,2009,paper,Synchronization and Arbitration in GALS,David Kinniment,,,fmgals2009.txt
+4,2009,paper,GALS for Bursty Data Transfer based on Clock Coupling,Milos Krstic; Xin Fan; Eckhard Grass; Frank K. Gürkaynak,,,fmgals2009.txt
+4,2009,paper,The Future of Formal Methods and GALS Design,Kenneth S. Stevens; Daniel Gebhardt; JunBok You; Yang Xu; Vikas S. Vij; Shomit Das; Krishnaji Desai,,,fmgals2009.txt

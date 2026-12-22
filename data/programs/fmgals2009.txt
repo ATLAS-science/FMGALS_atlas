@@ -1,0 +1,12 @@
+# FMGALS 2009 (4th FMGALS), held with DATE 2009
+# source: https://doi.org/10.1016/j.entcs.2009.07.025; https://doi.org/10.1016/j.entcs.2009.07.026; https://doi.org/10.1016/j.entcs.2009.07.027; https://doi.org/10.1016/j.entcs.2009.07.028; https://doi.org/10.1016/j.entcs.2009.07.029; https://doi.org/10.1016/j.entcs.2009.07.030; https://doi.org/10.1016/j.entcs.2009.07.031; https://doi.org/10.1016/j.entcs.2009.07.032 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Modeling and Analyzing the Implementation of Latency-Insensitive Protocols Using the Polychrony Framework | Bin Xue {Bin Xue Dblpiexfbda}; Sandeep K. Shukla {Sandeep K. Shukla Dblpsxskshukla}
+Latency-Insensitive Design: Retry Relay-Station and Fusion Shell | Julien Boucaron {Julien Boucaron Dblpcjxbeca}; Anthony Coadou {Anthony Coadou Dblpjhxhfdh}; Robert de Simone {Robert de Simone Dblpggxgijj}
+Adaptive Latency Insensitive Protocols and Elastic Circuits with Early Evaluation: A Comparative Analysis | Mario R. Casu {Mario R. Casu Dblpedxdid}; Luca Macchiarulo {Luca Macchiarulo Dblpafxfiac}
+Desynchronisation Technique Using Petri Nets | Sohini Dasgupta {Sohini Dasgupta Dblpdcxchic}; Alexandre Yakovlev {Alexandre Yakovlev Dblpidxeidh}
+An Analysis of the Composition of Synchronous Systems | Bijoy Antony Jose {Bijoy Antony Jose Dblpcadxfhdg}; Bin Xue {Bin Xue Dblpiexfbda}; Sandeep K. Shukla {Sandeep K. Shukla Dblpsxskshukla}
+Synchronization and Arbitration in GALS | David Kinniment {David Kinniment Dblpkxdjkinniment}
+GALS for Bursty Data Transfer based on Clock Coupling | Milos Krstic {Milos Krstic Dblpddxbjfe}; Xin Fan {Xin Fan Dblpihxdacbyd}; Eckhard Grass {Eckhard Grass Dblpdaxbfjh}; Frank K. Gürkaynak {Frank K. Gürkaynak Dblpcixgchc}
+The Future of Formal Methods and GALS Design | Kenneth S. Stevens {Kenneth S. Stevens Dblpeixffce}; Daniel Gebhardt {Daniel Gebhardt Dblpdixcbhf}; JunBok You {JunBok You Dblpdaxejae}; Yang Xu {Yang Xu Dblpgbxdjagydg}; Vikas S. Vij {Vikas S. Vij Dblpggxhfdj}; Shomit Das {Shomit Das Dblpbfxhfdj}; Krishnaji Desai {Krishnaji Desai Dblpigxhfdi}

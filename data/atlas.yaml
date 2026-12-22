@@ -1,0 +1,21 @@
+# Settings of the FMGALS atlas. Read by tools/build_atlas.py.
+id: fmgals
+short: "FMGALS"
+name: "International Workshop on Formal Methods for Globally Asynchronous Locally Synchronous Design"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/FMGALS_atlas
+site: https://atlas-science.github.io/FMGALS_atlas/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at the International Workshop on Formal Methods for Globally Asynchronous Locally Synchronous Design (FMGALS):
+  a workshop on chips whose parts each keep their own time, like people with different watches, and on proving with mathematics that they still understand each other. It met with the conference on formal methods FM in 2003, with MEMOCODE in 2005 and 2007, and with DATE in 2009.
+  It had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the programme pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2003, and the talks, sessions and session chairs of all years.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  in the list “Show”.
